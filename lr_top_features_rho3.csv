@@ -1,0 +1,11 @@
+feature,weight_per_sd
+mean(sinr_db),11.69875463386503
+mean(busy_logit),-7.07761440237538
+min(rssi_dbm),-7.048226716149052
+min(busy_logit),6.542115339114141
+mean(rssi_dbm),-4.515853571509872
+mean(downshifts_log),2.3778368696879943
+min(phy_rate_mbps),2.1304214656278373
+min(downshifts_log),-1.913161110077268
+slope(rssi_dbm),-1.559223916544423
+min(sinr_db),-1.1074172669968825
