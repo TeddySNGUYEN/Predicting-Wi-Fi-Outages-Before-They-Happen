@@ -14,3 +14,11 @@ Manuscript figure generation scripts.
 Experimental reproduction instructions.
 
 This release preserves the source-code version associated with the manuscript submission.
+
+
+## V4-Lightweight (Revised Benchmark)
+
+The revised benchmark contains 120 independent ns-3.45
+simulation runs, including 36 held-out test runs.
+
+See [V4 documentation and reproducibility instructions](README_V4.md).

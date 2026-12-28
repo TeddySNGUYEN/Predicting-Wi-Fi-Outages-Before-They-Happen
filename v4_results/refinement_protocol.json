@@ -1,0 +1,36 @@
+{
+  "data_hash": "28a2fedd4f57d77601058b48215fc52fee4ff2897b7f5429776644e9bb4f2e69",
+  "base_code_hash": "44aec284e587ad402af565e0f5aa0999a90ec77a1f2ff6fb121cc0d28838ec1e",
+  "extension_code_hash": "b1552a5e4ce1d1c6eb4800ba46dfa1da994d4a7d694ab7b87ec0149a8a987e4e",
+  "original_hashes": {
+    "baselines.joblib": "c6af97f6812acf1699fd3e027bb637f9d193f2f07a5b43bb3f4b01bfef34833e",
+    "latent.joblib": "39a9cddb4ce4de370ec237d8a1e16bf42972f9f598c33bfd8246b9cf84f249f7",
+    "thresholds.joblib": "2dcdd7dedf3f495fe90220c1a73f12d58b83f89d0e1de34c80a7b77e4a86f610",
+    "validation_results.csv": "e9e901422e134790e99c7da3d091a683e437e633edb47206ae5cd22bc1cfa8b2",
+    "latent_selection.csv": "2f0c9b9bc904868d1df31f1bd3a54b3c70a5c4c20ebc4e49fbd4c60afd9e9a39"
+  },
+  "selected_latent": "CA-HMM-T",
+  "specs": {
+    "CA-HMM + LR": [
+      "selected",
+      true,
+      "lr"
+    ],
+    "CA-HMM + RF (indirect context only)": [
+      "selected",
+      false,
+      "rf"
+    ],
+    "HMM + RF (homogeneous latent)": [
+      "HMM",
+      true,
+      "rf"
+    ]
+  },
+  "sampled_rows": 109907,
+  "sampled_positives": 9907,
+  "exploratory": true,
+  "primary": "Hybrid",
+  "exploratory_best_validation": "CA-HMM + RF (indirect context only)",
+  "description": "One post-initial-validation round, all three models retained; same training sampling, validation threshold rule; no test access."
+}

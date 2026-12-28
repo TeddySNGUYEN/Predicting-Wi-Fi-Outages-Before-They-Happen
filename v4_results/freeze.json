@@ -1,0 +1,15 @@
+{
+  "smoke": false,
+  "data_hash": "28a2fedd4f57d77601058b48215fc52fee4ff2897b7f5429776644e9bb4f2e69",
+  "code_hash": "44aec284e587ad402af565e0f5aa0999a90ec77a1f2ff6fb121cc0d28838ec1e",
+  "files": {
+    "baselines.joblib": "c6af97f6812acf1699fd3e027bb637f9d193f2f07a5b43bb3f4b01bfef34833e",
+    "latent.joblib": "39a9cddb4ce4de370ec237d8a1e16bf42972f9f598c33bfd8246b9cf84f249f7",
+    "thresholds.joblib": "2dcdd7dedf3f495fe90220c1a73f12d58b83f89d0e1de34c80a7b77e4a86f610",
+    "validation_results.csv": "e9e901422e134790e99c7da3d091a683e437e633edb47206ae5cd22bc1cfa8b2",
+    "latent_selection.csv": "2f0c9b9bc904868d1df31f1bd3a54b3c70a5c4c20ebc4e49fbd4c60afd9e9a39"
+  },
+  "source_sha256": "bf386893ef2ff9066eba17fee270e90d95a45e8c8f79379eb62675df78700c52",
+  "binary_sha256": "824f25a2e7fa5eae6ac5b868752361d92d455ed554d84999c4b532ddc4afcb61",
+  "variant": "CA-HMM-T"
+}

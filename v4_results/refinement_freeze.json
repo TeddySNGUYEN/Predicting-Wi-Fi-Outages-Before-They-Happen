@@ -1,0 +1,14 @@
+{
+  "smoke": false,
+  "data_hash": "28a2fedd4f57d77601058b48215fc52fee4ff2897b7f5429776644e9bb4f2e69",
+  "base_freeze_hash": "0dd2dc9ca3cdc0270c583a0569a625c250c6284b0f2659b6ebdb5d678c9ef027",
+  "extension_code_hash": "b1552a5e4ce1d1c6eb4800ba46dfa1da994d4a7d694ab7b87ec0149a8a987e4e",
+  "files": {
+    "refinement.joblib": "e5e42265d40f09b960a6f0a61c7a2dcd27ed33dc1efed072257fd4a018323494",
+    "refinement_validation.csv": "85d1c514530304b47dbb4b2164fd714d81e8662c03408ce070af1939d0c157b8",
+    "validation_extended.csv": "2366b96108518729b2ebbdd0c6c52e24353519f1f4b4f3594621af0d6354b3be",
+    "refinement_protocol.json": "fdb3fa77761692b2fbb76b1b892ac0fdaffb1400d37641671a1477bcf3f66c14"
+  },
+  "primary": "Hybrid",
+  "exploratory_best_validation": "CA-HMM + RF (indirect context only)"
+}
