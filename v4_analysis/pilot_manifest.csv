@@ -1,0 +1,6 @@
+run_id,rng_seed,rng_run,layout,mechanism,role,split,duration_s,stations,bin_seconds,reference_start_hour,context_ratio
+PILOT-1001,20261223,1001,apartment,power_ramp,event,pilot,900,8,1,,3
+PILOT-1002,20261223,1002,apartment,interference,event,pilot,900,8,1,,3
+PILOT-1003,20261223,1003,apartment,obstruction,event,pilot,900,8,1,,3
+PILOT-1004,20261223,1004,apartment,ap_off,event,pilot,900,8,1,,3
+PILOT-1005,20261223,1005,apartment,reference,reference,pilot,900,8,1,18,
